@@ -1,0 +1,4 @@
+.heroPhoto { background-image: url('/highgrade-haulers-demo/highgrade-hauling-hero.png'); background-position: center; }
+.splitImage { background-image: url('/highgrade-haulers-demo/highgrade-hauling-hero.png'); background-position: 74% center; }
+.brand img, footer img { display: none; }
+.brand::before, footer .shell::before { content: ''; display: block; width: 210px; height: 70px; background: url('/highgrade-haulers-demo/highgrade-logo.png') center / contain no-repeat; }
